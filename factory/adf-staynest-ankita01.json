@@ -1,0 +1,16 @@
+{
+	"name": "adf-staynest-ankita01",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "b803ecff-d0ae-4c57-b428-07c66c0a60f4",
+		"tenantId": "98f95420-4ded-4ecf-a624-61a250ec940e"
+	}
+}
