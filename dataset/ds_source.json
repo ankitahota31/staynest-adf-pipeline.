@@ -1,6 +1,7 @@
 {
 	"name": "ds_source",
 	"properties": {
+		"description": "Reads hotels.csv from raw.",
 		"linkedServiceName": {
 			"referenceName": "ls_staynest_storage",
 			"type": "LinkedServiceReference"
