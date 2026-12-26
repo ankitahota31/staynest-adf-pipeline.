@@ -5,7 +5,14 @@
 			{
 				"name": "Copy_hotels",
 				"type": "Copy",
-				"dependsOn": [],
+				"dependsOn": [
+					{
+						"activity": "Get_raw_files",
+						"dependencyConditions": [
+							"Completed"
+						]
+					}
+				],
 				"policy": {
 					"timeout": "0.00:20:00",
 					"retry": 0,
