@@ -1,6 +1,7 @@
 {
 	"name": "pl_staynest_raw_to_bronze",
 	"properties": {
+		"description": "Move and inspect raw files",
 		"activities": [
 			{
 				"name": "Copy_hotels",
